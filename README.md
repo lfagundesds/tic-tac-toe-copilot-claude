@@ -2,6 +2,17 @@
 
 A simple terminal-based **Tic-Tac-Toe** game written in **Java** with **Maven**, and completely created with **GitHub Copilot** and **Claude Sonnet 4.5**.
 
+## Project Purpose
+
+This project was created to demonstrate proficiency with **LLM-based coding assistants** and showcase a complete **software development lifecycle**. It illustrates:
+
+- **Development**: Building a functional application from scratch using AI-assisted coding
+- **Testing**: Comprehensive unit testing with JUnit 5 achieving 100% code coverage
+- **Documentation**: Clear README with usage instructions and development history
+- **Packaging**: Maven-based build system with executable JAR distribution
+
+The entire project was developed through iterative collaboration with GitHub Copilot and Claude Sonnet 4.5, with full conversation history preserved in [conversation-log.txt](conversation-log.txt).
+
 ## Features
 
 - Two-player gameplay (X and O)
